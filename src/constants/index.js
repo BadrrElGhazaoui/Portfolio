@@ -89,8 +89,12 @@ export const navLinks = [
     title: "Work",
   },
   {
-    id: "extracurricular",
+    id: "certifications",
     title: "Certifications",
+  },
+  {
+    id: "memberships",
+    title: "Memberships & cultural life",
   },
   {
     id: "skills",

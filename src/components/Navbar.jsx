@@ -46,7 +46,7 @@ const Navbar = () => {
           </span>
         </a>
 
-        <ul className="hidden items-center gap-6 lg:flex xl:gap-8">
+        <ul className="hidden items-center gap-3 xl:flex xl:gap-5">
           {navLinks.map((nav) => (
             <li key={nav.id}>
               <a
@@ -61,7 +61,7 @@ const Navbar = () => {
 
         <button
           type="button"
-          className="flex h-11 w-11 items-center justify-center rounded-xl border border-navy/10 text-navy transition-colors hover:border-accent/40 hover:bg-navy/5 lg:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-xl border border-navy/10 text-navy transition-colors hover:border-accent/40 hover:bg-navy/5 xl:hidden"
           aria-label={toggle ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={toggle}
           aria-controls="mobile-navigation"
@@ -90,7 +90,7 @@ const Navbar = () => {
       {toggle && (
         <div
           id="mobile-navigation"
-          className="border-t border-navy/10 bg-white/98 px-6 py-5 shadow-2xl backdrop-blur-xl sm:px-10 lg:hidden"
+          className="border-t border-navy/10 bg-white/98 px-6 py-5 shadow-2xl backdrop-blur-xl sm:px-10 xl:hidden"
         >
           <ul className="mx-auto flex max-w-7xl flex-col gap-1">
             {navLinks.map((nav) => (

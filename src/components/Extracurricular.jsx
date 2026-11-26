@@ -162,7 +162,7 @@ const MembershipCard = ({ logo, initials, name, detail, note, href, tone }) => (
 
 const Extracurricular = () => (
   <div>
-    <motion.div variants={fadeIn("up", "spring", 0.05, 0.65)} className="mb-16">
+    <motion.div id="memberships" variants={fadeIn("up", "spring", 0.05, 0.65)} className="mb-16 scroll-mt-28">
       <p className={`${styles.sectionSubText} text-center`}>
         Beyond the classroom
       </p>
@@ -179,7 +179,7 @@ const Extracurricular = () => (
       </div>
     </motion.div>
 
-    <motion.div variants={fadeIn("up", "spring", 0.1, 0.65)}>
+    <motion.div id="certifications" variants={fadeIn("up", "spring", 0.1, 0.65)} className="scroll-mt-28">
       <p className={`${styles.sectionSubText} text-center`}>
         Continuous learning
       </p>
