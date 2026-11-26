@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
 import { fadeIn } from "../utils/motion";
-import { resume } from "../assets";
 
 const highlights = [
   { label: "Based in", value: "Lille, France" },
@@ -41,14 +40,25 @@ const About = () => (
       </div>
 
       <div className="mt-9 flex flex-wrap gap-3">
-        <a
-          href={resume}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="button-primary"
-        >
-          View my résumé <span aria-hidden="true">↗</span>
-        </a>
+        <details className="resume-menu">
+          <summary className="button-primary cursor-pointer list-none">
+            View my résumé <span aria-hidden="true">⌄</span>
+          </summary>
+          <div className="resume-menu-panel">
+            <a href="/Badr-El-Ghazaoui-CV-English.pdf" target="_blank" rel="noopener noreferrer">
+              <span>English</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+              <span>Français</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="/Badr-El-Ghazaoui-CV-Español.pdf" target="_blank" rel="noopener noreferrer">
+              <span>Español</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </details>
         <a
           href="https://www.linkedin.com/in/badr-el-ghazaoui"
           target="_blank"
