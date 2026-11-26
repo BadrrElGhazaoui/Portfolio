@@ -111,6 +111,15 @@ const memberships = [
     tone: "border-rose-200 bg-rose-50 text-rose-900",
   },
   {
+    logo: "/ajmf-logo.webp",
+    initials: "AJMF",
+    name: "Fédération des Associations de la Jeunesse Marocaine en France",
+    detail: "National network of Moroccan youth associations across France",
+    note: "National federation member",
+    href: "https://www.instagram.com/ajmf_france/",
+    tone: "border-red-200 bg-red-50 text-red-900",
+  },
+  {
     logo: "/owasp-logo.svg",
     initials: "OWASP",
     name: "OWASP Foundation",
