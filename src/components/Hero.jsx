@@ -57,6 +57,10 @@ const Hero = () => (
           <img
             src={heroPortrait}
             alt="Portrait of Badr El Ghazaoui"
+            width="860"
+            height="1048"
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full rounded-[1.55rem] object-cover object-[50%_32%]"
           />
           <div className="hero-photo-shade absolute inset-2 rounded-[1.55rem]" />

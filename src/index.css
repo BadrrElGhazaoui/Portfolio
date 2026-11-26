@@ -3,6 +3,29 @@
 @tailwind components;
 @tailwind utilities;
 
+@media (max-width: 767px) {
+  .hero-glow {
+    width: 12rem;
+    height: 12rem;
+    filter: blur(48px);
+  }
+
+  .hero-section::before {
+    background-size: 24px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -17,7 +40,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 280px;
   background: #f8fafc;
   color: #10243d;
   -webkit-font-smoothing: antialiased;

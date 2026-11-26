@@ -118,6 +118,35 @@
   padding: 0.5rem;
 }
 
+.country-badge {
+  display: inline-flex;
+  height: 1.875rem;
+  width: 1.875rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+  border-radius: 9999px;
+  box-shadow: 0 5px 18px -8px rgba(16, 36, 61, 0.45), 0 0 0 1px rgba(16, 36, 61, 0.08);
+  overflow: hidden;
+}
+
+.country-morocco {
+  background: #c1272d;
+}
+
+.morocco-star {
+  height: 0.9rem;
+  width: 0.9rem;
+  background: #006233;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 56%, 79% 91%, 50% 70%, 21% 91%, 32% 56%, 2% 35%, 39% 35%);
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.08));
+}
+
+.country-france {
+  background: linear-gradient(90deg, #244a8f 0 33.333%, #ffffff 33.333% 66.666%, #ef4444 66.666% 100%);
+}
+
 .education-date {
   border: 1px solid rgba(49, 90, 130, 0.18);
   border-radius: 9999px;

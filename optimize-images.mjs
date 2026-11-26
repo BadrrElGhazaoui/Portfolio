@@ -4,6 +4,9 @@ import path from "path";
 
 const widths = {
   pfp: 1000, herobg: null, piano: 1134, moondiscoveries: 1134,
+  axelotlanding: 1134, netdashlanding: 1134, securebankdash: 1134,
+  "demonstration 2": 1134, knifethrow_demonstration: 1134,
+  atsscreenerlanding: 1134,
   unitar: 546, "unu-ias": 400, uie: 350, france: 454,
   google: 180, uae: 180, efset: 180, github: 72,
   ubuntu: 220, virtualbox: 220, azure: 220, python: 220,

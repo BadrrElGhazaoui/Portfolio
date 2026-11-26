@@ -35,7 +35,16 @@ const Education = () => (
                 className="h-8 w-8 object-contain"
               />
             </span>
-            <span className="education-date">{item.date}</span>
+            <div className="flex items-center gap-2">
+              <span
+                className={`country-badge ${item.country === "FR" ? "country-france" : "country-morocco"}`}
+                role="img"
+                aria-label={item.country === "FR" ? "France" : "Morocco"}
+              >
+                {item.country === "MA" && <span className="morocco-star" aria-hidden="true" />}
+              </span>
+              <span className="education-date">{item.date}</span>
+            </div>
           </div>
 
           <h3 className="mt-6 text-lg font-semibold leading-7 tracking-tight text-navy">

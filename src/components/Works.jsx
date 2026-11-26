@@ -1,4 +1,3 @@
-import { Tilt } from "react-tilt";
 import { motion } from "framer-motion";
 
 import { styles } from "../styles";
@@ -20,13 +19,7 @@ const ProjectCard = ({
 }) => {
   return (
     <motion.div variants={animate}>
-      <Tilt
-        options={{
-          max: 7,
-          scale: 1,
-          speed: 350,
-        }}
-        className="group flex h-full flex-col rounded-2xl border border-navy/10 bg-white p-4 shadow-card transition-colors duration-300 hover:border-accent/40"
+      <div className="group flex h-full flex-col rounded-2xl border border-navy/10 bg-white p-4 shadow-card transition-[border-color,transform] duration-300 hover:border-accent/40 motion-safe:md:hover:-translate-y-1"
       >
         <div className="relative h-[220px] w-full overflow-hidden rounded-xl border border-navy/5 bg-[#eef2f7]">
           <img
@@ -103,7 +96,7 @@ const ProjectCard = ({
             )}
           </div>
         )}
-      </Tilt>
+      </div>
     </motion.div>
   );
 };

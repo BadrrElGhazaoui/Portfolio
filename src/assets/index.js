@@ -1,11 +1,11 @@
 import unicef from "./unicef.pdf";
 import uie from "./uie.webp";
-import piano from "./piano.jpg";
+import piano from "./piano.webp";
 import france from "./france.webp";
 import efset from "./efset.webp";
 export { default as france } from "./france.webp";
 export { default as efset } from "./efset.webp";
-export { default as piano } from "./piano.jpg";
+export { default as piano } from "./piano.webp";
 export { default as att } from "./arms-trade-treaty.pdf";
 export { default as unitar } from "./unitar.webp";
 export { default as lecedre } from "./lecedre.png";
@@ -24,7 +24,6 @@ export { estice };
 import Hackviser from "./Hackviser.pdf";
 export { Hackviser };
 import moondiscoveries from "./moondiscoveries.webp";
-import rayanePreview from "./rayane-sdiri-preview.webp";
 import heroPortrait from "./badr-portrait.webp";
 import pedroPieces from "./pedro-pieces-logo.png";
 import backend from "./backend.png";
@@ -95,16 +94,16 @@ import aws from "./tech/aws.png";
 import microsoft from "./company/microsoft.png";
 import tutor from "./company/tutor.svg";
 
-import axelotlanding from "./axelotlanding.png"
-import netdashlanding from "./netdashlanding.png"
-import securebankdashboard from "./securebankdash.jpg"
-import sunnifyimage from "./demonstration 2.jpg"
-import knifethrowimage from "./knifethrow_demonstration.jpg"
+import axelotlanding from "./axelotlanding.webp"
+import netdashlanding from "./netdashlanding.webp"
+import securebankdashboard from "./securebankdash.webp"
+import sunnifyimage from "./demonstration 2.webp"
+import knifethrowimage from "./knifethrow_demonstration.webp"
 // import pythonanalysis from "./data_analysis.png"
 // import password_generator from "./passwordgenerator.png"
 // import wordsearch from "./wordsearchoutput.jpg"  // unused - commented out in constants
 // import financialflowimage from "./FinancialFlowDemonstration.png"
-import atsscreenerlanding from "./atsscreenerlanding.png"
+import atsscreenerlanding from "./atsscreenerlanding.webp"
 // import enterpriseapitester from "./enterpriseapiui.png"
  
 // Use the stable route; dev/prod redirect to /resume/<basename>
@@ -141,7 +140,6 @@ export {
   otu,
   rhhs,
   moondiscoveries,
-  rayanePreview,
   heroPortrait,
   pedroPieces,
   wonderland,

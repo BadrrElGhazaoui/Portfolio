@@ -20,7 +20,6 @@ import {
   ToolsoftheTrade_LinuxandSQL,
   Assets_Threats_andVulnerabilities,
   moondiscoveries,
-  rayanePreview,
   backend,
   web,
   lecedre,
@@ -135,6 +134,7 @@ const education = [
     company_name: "Groupe Scolaire Le Cedre",
     icon: lecedre,
     iconBg: "#fff",
+    country: "MA",
     date: "2012-2024",
     points: [
       "With highest honors - Regional Exam 2023",
@@ -147,6 +147,7 @@ const education = [
     company_name: "National Schools of Commerce and Management of Settat",
     icon: encgsettat,
     iconBg: "#fff",
+    country: "MA",
     date: "2024-2026",
     points: [
       "1st Year - Grade : C+ ",
@@ -158,6 +159,7 @@ const education = [
     company_name: "ESTICE - International Management - Université Catholique de Lille",
     icon: estice,
     iconBg: "#fff",
+    country: "FR",
     date: "2026-2027",
     points: [
       "Pursuing a Licence in International Management within a multicultural, English/French bilingual program",
@@ -438,28 +440,6 @@ points: [
 
 const projects = [
 
-{
-  name: "Rayane Sdiri — Athlete Portfolio",
-  description:
-    "Designed and developed by Badr El Ghazaoui for Rayane Sdiri, Moroccan national-team épée fencer and three-time Moroccan champion. The portfolio brings his sporting journey, achievements, community work, and collaborations together in one polished digital presence.",
-  tags: [
-    {
-      name: "Athlete Portfolio",
-      color: "blue-text-gradient",
-    },
-    {
-      name: "Web Design",
-      color: "green-text-gradient",
-    },
-    {
-      name: "Web Development",
-      color: "pink-text-gradient",
-    },
-  ],
-  image: rayanePreview,
-  live_project_link: "https://badrrelghazaoui.github.io/RayaneSdiri/",
-  live_project_label: "Visit Website",
-},
 {
   name: "Moon Discoveries 🌙",
   description:
