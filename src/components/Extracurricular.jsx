@@ -91,8 +91,94 @@ const CertificationCard = ({
   </article>
 );
 
+const memberships = [
+  {
+    logo: "https://frmechecs.ma/wp-content/uploads/2024/07/logo-V2.png",
+    initials: "♞",
+    name: "Royal Moroccan Chess Federation",
+    detail: "Casablanca Youth Association",
+    note: "Chess federation member",
+    href: "https://ratings.fide.com/profile/9083308",
+    tone: "border-emerald-200 bg-emerald-50 text-emerald-900",
+  },
+  {
+    logo: "https://www.marocainsenfrance.fr/logo.png",
+    initials: "MF",
+    name: "Marocains en France",
+    detail: "Student community and support network",
+    note: "Member",
+    href: "https://www.marocainsenfrance.fr/",
+    tone: "border-rose-200 bg-rose-50 text-rose-900",
+  },
+  {
+    logo: "/owasp-logo.svg",
+    initials: "OWASP",
+    name: "OWASP Foundation",
+    detail: "Individual student membership",
+    note: "Active member",
+    href: "https://owasp.org/",
+    tone: "border-orange-200 bg-orange-50 text-orange-900",
+  },
+  {
+    logo: "https://if-maroc.org/wp-content/uploads/2022/11/If_Maroc_Logo.png",
+    initials: "IF",
+    name: "Institut Français du Maroc",
+    detail: "Member from 2020 to 2026",
+    note: "Morocco · 6 years",
+    href: "https://if-maroc.org/",
+    tone: "border-blue-200 bg-blue-50 text-blue-900",
+  },
+  {
+    logo: "https://www.ville-roubaix.fr/static/7874f46339014015f7f9ff02b947e87e/f4716/logo-la_grand_plage-bleu.webp",
+    initials: "GP",
+    name: "Médiathèque La Grand-Plage",
+    detail: "Roubaix public library",
+    note: "Current member",
+    href: "https://www.ville-roubaix.fr/services-infos-pratiques/culture-et-patrimoine/livre-et-lecture/",
+    tone: "border-cyan-200 bg-cyan-50 text-cyan-900",
+  },
+];
+
+const MembershipCard = ({ logo, initials, name, detail, note, href, tone }) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="group flex min-h-[142px] items-start gap-4 rounded-2xl border border-navy/10 bg-white p-5 shadow-card transition duration-200 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg"
+  >
+    <span
+      style={logo === "/owasp-logo.svg" ? { backgroundColor: "#00549e" } : undefined}
+      className={`flex h-12 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border p-1.5 text-sm font-bold tracking-tight ${logo === "/owasp-logo.svg" ? "border-[#00549e]" : "bg-white"} ${tone}`}
+    >
+      {logo ? <img src={logo} alt={`${name} logo`} loading="lazy" decoding="async" className="h-full w-full object-contain" /> : initials}
+    </span>
+    <span className="min-w-0">
+      <span className="block text-base font-semibold leading-6 text-navy">{name}</span>
+      <span className="mt-1 block text-sm leading-5 text-secondary">{detail}</span>
+      <span className="mt-3 block text-xs font-semibold uppercase tracking-[0.12em] text-accent">{note} <span aria-hidden="true" className="transition group-hover:translate-x-1">↗</span></span>
+    </span>
+  </a>
+);
+
 const Extracurricular = () => (
   <div>
+    <motion.div variants={fadeIn("up", "spring", 0.05, 0.65)} className="mb-16">
+      <p className={`${styles.sectionSubText} text-center`}>
+        Beyond the classroom
+      </p>
+      <h2 className={`${styles.sectionHeadText} mt-2 text-center`}>
+        Memberships &amp; cultural life
+      </h2>
+      <p className="mx-auto mt-4 max-w-2xl text-center text-sm leading-6 text-secondary sm:text-base">
+        Communities that connect my interests in chess, cybersecurity, culture, and reading across Morocco and France.
+      </p>
+      <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {memberships.map((membership) => (
+          <MembershipCard key={membership.name} {...membership} />
+        ))}
+      </div>
+    </motion.div>
+
     <motion.div variants={fadeIn("up", "spring", 0.1, 0.65)}>
       <p className={`${styles.sectionSubText} text-center`}>
         Continuous learning
