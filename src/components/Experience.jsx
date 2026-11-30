@@ -1,13 +1,10 @@
-import { motion } from "framer-motion";
-
 import { styles } from "../styles";
 import { experiences } from "../constants";
 import { SectionWrapper } from "../hoc";
-import { fadeIn } from "../utils/motion";
 
 const Experience = () => (
   <div>
-    <motion.div variants={fadeIn("up", "spring", 0.1, 0.65)}>
+    <div>
       <p className={`${styles.sectionSubText} text-center`}>
         Professional experience
       </p>
@@ -18,16 +15,15 @@ const Experience = () => (
         Practical experience supporting business operations and working with
         people, information, and everyday office tools.
       </p>
-    </motion.div>
+    </div>
 
     <div className="mt-10 space-y-5">
-      {experiences.map((experience, index) => (
-        <motion.article
+      {experiences.map((experience) => (
+        <article
           key={`${experience.company_name}-${experience.date}`}
-          variants={fadeIn("up", "spring", index * 0.1, 0.6)}
-          className="experience-card grid gap-7 p-6 sm:p-8 lg:grid-cols-[minmax(220px,0.7fr)_minmax(0,1.3fr)] lg:gap-10"
+          className="experience-card grid gap-6 p-5 sm:p-8 lg:grid-cols-[minmax(220px,0.7fr)_minmax(0,1.3fr)] lg:gap-10"
         >
-          <div className="flex items-start gap-4 lg:flex-col lg:gap-5">
+          <div className="flex min-w-0 flex-col gap-4 sm:flex-row sm:items-start lg:flex-col lg:gap-5">
             <span className="experience-logo">
               <img
                 src={experience.icon}
@@ -37,7 +33,7 @@ const Experience = () => (
                 className="h-full w-full object-contain"
               />
             </span>
-            <div>
+            <div className="min-w-0">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
                 {experience.date}
               </p>
@@ -64,7 +60,7 @@ const Experience = () => (
               </li>
             ))}
           </ul>
-        </motion.article>
+        </article>
       ))}
     </div>
   </div>

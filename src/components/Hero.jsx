@@ -1,5 +1,3 @@
-import { motion } from "framer-motion";
-
 import { heroPortrait } from "../assets";
 
 const Hero = () => (
@@ -8,12 +6,7 @@ const Hero = () => (
     <div className="hero-glow hero-glow-two" aria-hidden="true" />
 
     <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[1.2fr_0.8fr] lg:gap-12">
-      <motion.div
-        initial={{ opacity: 0, y: 22 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10"
-      >
+      <div className="hero-enter relative z-10">
         <p className="mb-7 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-secondary sm:text-sm">
           <span className="h-2 w-2 rounded-full bg-accent shadow-[0_0_14px_rgba(49,90,130,0.3)]" />
           International Management · Lille, France
@@ -45,21 +38,16 @@ const Hero = () => (
           <span>Morocco&nbsp; → &nbsp;France</span>
           <span>Arabic · French · English · Spanish</span>
         </div>
-      </motion.div>
+      </div>
 
-      <motion.div
-        initial={{ opacity: 0, scale: 0.96, y: 16 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-        className="relative mx-auto w-full max-w-[430px] lg:ml-auto"
-      >
+      <div className="hero-enter hero-enter-delay relative mx-auto w-full max-w-[430px] lg:ml-auto">
         <div className="hero-photo-frame relative aspect-[0.82] overflow-hidden rounded-[2rem] border border-white/10 p-2">
           <img
             src={heroPortrait}
             alt="Portrait of Badr El Ghazaoui"
             width="860"
             height="1048"
-            fetchPriority="high"
+            fetchpriority="high"
             decoding="async"
             className="h-full w-full rounded-[1.55rem] object-cover object-[50%_32%]"
           />
@@ -77,7 +65,7 @@ const Hero = () => (
         <span className="absolute -left-7 top-10 hidden rounded-full border border-white/10 bg-[#121b18] px-4 py-2 text-xs font-medium tracking-wide text-white/80 shadow-xl sm:block">
           MOROCCO · FRANCE
         </span>
-      </motion.div>
+      </div>
     </div>
   </section>
 );

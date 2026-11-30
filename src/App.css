@@ -43,8 +43,37 @@
 }
 
 .section-rendering {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 1000px;
+  /*
+   * Keep animated, anchor-targeted sections in the layout. `content-visibility:
+   * auto` can leave this section skipped on mobile after navigating to
+   * #memberships, so the memberships content appears as a blank page.
+   */
+  content-visibility: visible;
+}
+
+.hero-enter {
+  animation: hero-rise 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-enter-delay {
+  animation-delay: 120ms;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-enter {
+    animation: none;
+  }
 }
 
 

@@ -4,6 +4,7 @@ import { styles } from "../styles";
 import { extracurricular } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn } from "../utils/motion";
+import { myoLogoData } from "../assets/myo-logo-data";
 
 const CertificationCard = ({
   title,
@@ -120,6 +121,15 @@ const memberships = [
     tone: "border-red-200 bg-red-50 text-red-900",
   },
   {
+    logo: myoLogoData,
+    initials: "MYO",
+    name: "Moroccan Youth Organisation",
+    detail: "Empowering youth, connecting institutions, shaping Morocco’s future",
+    note: "Youth organisation member",
+    href: "https://myo.ma/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAacjTO7_YeSglH-b6Pn9pRmJdGaquyQ_4Lnv_fdmeQwSgamc4arykAGQGXUFNw_aem_cI-n-xP9_DS_DhucocU0gA",
+    tone: "border-red-200 bg-red-50 text-red-900",
+  },
+  {
     logo: "/owasp-logo.svg",
     initials: "OWASP",
     name: "OWASP Foundation",
@@ -159,7 +169,22 @@ const MembershipCard = ({ logo, initials, name, detail, note, href, tone }) => (
       style={logo === "/owasp-logo.svg" ? { backgroundColor: "#00549e" } : undefined}
       className={`flex h-12 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border p-1.5 text-sm font-bold tracking-tight ${logo === "/owasp-logo.svg" ? "border-[#00549e]" : "bg-white"} ${tone}`}
     >
-      {logo ? <img src={logo} alt={`${name} logo`} loading="lazy" decoding="async" className="h-full w-full object-contain" /> : initials}
+      {logo && (
+        <img
+          src={logo}
+          alt={`${name} logo`}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-contain"
+          onError={(event) => {
+            event.currentTarget.hidden = true;
+            event.currentTarget.nextElementSibling.hidden = false;
+          }}
+        />
+      )}
+      <span hidden={Boolean(logo)} aria-hidden="true">
+        {initials}
+      </span>
     </span>
     <span className="min-w-0">
       <span className="block text-base font-semibold leading-6 text-navy">{name}</span>
@@ -171,7 +196,7 @@ const MembershipCard = ({ logo, initials, name, detail, note, href, tone }) => (
 
 const Extracurricular = () => (
   <div>
-    <motion.div id="memberships" variants={fadeIn("up", "spring", 0.05, 0.65)} className="mb-16 scroll-mt-28">
+    <div id="memberships" className="mb-16 scroll-mt-28">
       <p className={`${styles.sectionSubText} text-center`}>
         Beyond the classroom
       </p>
@@ -186,7 +211,7 @@ const Extracurricular = () => (
           <MembershipCard key={membership.name} {...membership} />
         ))}
       </div>
-    </motion.div>
+    </div>
 
     <motion.div id="certifications" variants={fadeIn("up", "spring", 0.1, 0.65)} className="scroll-mt-28">
       <p className={`${styles.sectionSubText} text-center`}>
