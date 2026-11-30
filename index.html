@@ -33,7 +33,7 @@
 
     <meta
       name="description"
-      content="Meet Badr El Ghazaoui, an international management student in Lille, France, and a member of the Royal Moroccan Chess Federation, Casablanca Youth Association, Marocains en France, OWASP Foundation, Institut Français du Maroc (2020–2026), and Médiathèque La Grand-Plage in Roubaix."
+      content="Meet Badr El Ghazaoui, an international management student in Lille, France, writer of Moon Discoveries, and a member of the Royal Moroccan Chess Federation, Casablanca Youth Association, Marocains en France, AJMF, Moroccan Youth Organisation, OWASP Foundation, Institut Français du Maroc (2020–2026), and Médiathèque La Grand-Plage in Roubaix."
     />
 
     <meta name="robots" content="index, follow" />
@@ -41,6 +41,9 @@
     <meta name="googlebot" content="index, follow" />
 
     <link rel="canonical" href="https://badrelghazaoui.com/" />
+    <link rel="author" href="https://moondiscoveries.com/" />
+    <link rel="me" href="https://www.linkedin.com/in/badr-el-ghazaoui/" />
+    <link rel="me" href="https://github.com/BadrrElGhazaoui" />
 
     <!-- Open Graph: social sharing previews -->
     <meta property="og:type" content="website" />
@@ -48,7 +51,7 @@
     <meta property="og:title" content="Badr El Ghazaoui — International Management & Technology" />
     <meta
       property="og:description"
-      content="Meet Badr El Ghazaoui, an international management student in Lille, France, and a member of the Royal Moroccan Chess Federation, Casablanca Youth Association, Marocains en France, OWASP Foundation, Institut Français du Maroc (2020–2026), and Médiathèque La Grand-Plage in Roubaix."
+      content="Meet Badr El Ghazaoui, an international management student in Lille, France, writer of Moon Discoveries, and a member of the Royal Moroccan Chess Federation, Casablanca Youth Association, Marocains en France, AJMF, Moroccan Youth Organisation, OWASP Foundation, Institut Français du Maroc (2020–2026), and Médiathèque La Grand-Plage in Roubaix."
     />
     <meta property="og:url" content="https://badrelghazaoui.com/" />
     <meta property="og:image" content="https://badrelghazaoui.com/share-preview.png" />
@@ -61,7 +64,7 @@
     <meta name="twitter:title" content="Badr El Ghazaoui — International Management & Technology" />
     <meta
       name="twitter:description"
-      content="International management student and member of the Royal Moroccan Chess Federation, Casablanca Youth Association, Marocains en France, OWASP Foundation, Institut Français du Maroc, and Médiathèque La Grand-Plage."
+      content="International management student, writer of Moon Discoveries, and member of the Royal Moroccan Chess Federation, Casablanca Youth Association, Marocains en France, AJMF, Moroccan Youth Organisation, OWASP Foundation, Institut Français du Maroc, and Médiathèque La Grand-Plage."
     />
     <meta name="twitter:image" content="https://badrelghazaoui.com/share-preview.png" />
 
@@ -75,11 +78,13 @@
       "email": "mailto:badr@badrelghazaoui.com",
       "url": "https://badrelghazaoui.com/",
       "mainEntityOfPage": "https://badrelghazaoui.com/",
-      "description": "Badr El Ghazaoui is an international management student at ESTICE, Université Catholique de Lille, in Lille, France. Originally from Morocco, he has an academic background at ENCG Settat and a Physical Sciences baccalaureate. His memberships include the Royal Moroccan Chess Federation and Casablanca Youth Association, Marocains en France, OWASP Foundation, Institut Français du Maroc (2020–2026), and Médiathèque La Grand-Plage in Roubaix. His interests include technology, cybersecurity, and creative projects, including Le Piano and Moon Discoveries. He speaks Arabic, French, English, and Spanish.",
+      "description": "Badr El Ghazaoui is an international management student at ESTICE, Université Catholique de Lille, in Lille, France. Originally from Morocco, he has an academic background at ENCG Settat and a Physical Sciences baccalaureate. His memberships include the Royal Moroccan Chess Federation and Casablanca Youth Association, Marocains en France, AJMF, Moroccan Youth Organisation, OWASP Foundation, Institut Français du Maroc (2020–2026), and Médiathèque La Grand-Plage in Roubaix. He is also the author of Moon Discoveries, a personal blog about Moroccan cinema, Arabic music, French literature, technology, and cybersecurity. He speaks Arabic, French, English, and Spanish.",
       "memberOf": [
         { "@type": "Organization", "name": "Royal Moroccan Chess Federation", "url": "https://frmechecs.ma/" },
         { "@type": "Organization", "name": "Casablanca Youth Association" },
         { "@type": "Organization", "name": "Marocains en France", "url": "https://www.marocainsenfrance.fr/" },
+        { "@type": "Organization", "name": "Fédération des Associations de la Jeunesse Marocaine en France", "alternateName": "AJMF", "url": "https://www.instagram.com/ajmf_france/" },
+        { "@type": "Organization", "name": "Moroccan Youth Organisation", "alternateName": "MYO", "url": "https://myo.ma/", "sameAs": "https://www.instagram.com/myoofficiel/" },
         { "@type": "Organization", "name": "OWASP Foundation", "url": "https://owasp.org/" },
         { "@type": "Organization", "name": "Institut Français du Maroc", "url": "https://if-maroc.org/" },
         { "@type": "Organization", "name": "Médiathèque La Grand-Plage", "url": "https://www.ville-roubaix.fr/services-infos-pratiques/culture-et-patrimoine/livre-et-lecture/" }
@@ -93,6 +98,9 @@
         "https://badrelghazaoui.itch.io",
         "https://www.youtube.com/@Badr-El-Ghazaoui"
       ],
+      "subjectOf": {
+        "@id": "https://moondiscoveries.com/#blog"
+      },
       "affiliation": {
         "@type": "EducationalOrganization",
         "name": "ESTICE",
@@ -145,6 +153,39 @@
         "Moroccan Cinema",
         "Arabic Music",
         "Creative Projects"
+      ]
+    }
+    </script>
+
+    <!-- Structured data: portfolio and personal blog relationship -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://badrelghazaoui.com/#website",
+          "url": "https://badrelghazaoui.com/",
+          "name": "Badr El Ghazaoui — International Management & Technology",
+          "publisher": { "@id": "https://badrelghazaoui.com/#person" },
+          "about": { "@id": "https://badrelghazaoui.com/#person" },
+          "isPartOf": { "@id": "https://moondiscoveries.com/#blog" }
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://moondiscoveries.com/#blog",
+          "url": "https://moondiscoveries.com/",
+          "name": "Moon Discoveries",
+          "alternateName": "Moon Discoveries by Badr El Ghazaoui",
+          "description": "A personal blog by Badr El Ghazaoui about Moroccan cinema, Arabic music, French literature, technology, cybersecurity, and ideas worth discovering.",
+          "author": { "@id": "https://badrelghazaoui.com/#person" },
+          "publisher": { "@id": "https://badrelghazaoui.com/#person" },
+          "inLanguage": "en",
+          "sameAs": [
+            "https://github.com/BadrrElGhazaoui/MoonDiscoveries",
+            "https://www.instagram.com/Moondiscoveries"
+          ]
+        }
       ]
     }
     </script>
