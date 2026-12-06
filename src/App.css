@@ -101,6 +101,7 @@
 .resume-menu {
   position: relative;
   z-index: 20;
+  align-self: flex-start;
 }
 
 .resume-menu summary::-webkit-details-marker {
@@ -112,10 +113,9 @@
 }
 
 .resume-menu-panel {
-  position: absolute;
-  top: calc(100% + 0.65rem);
-  left: 0;
+  position: static;
   width: 13.5rem;
+  margin-top: 0.65rem;
   overflow: hidden;
   border: 1px solid rgba(16, 36, 61, 0.12);
   border-radius: 0.75rem;
@@ -157,10 +157,7 @@
   }
 
   .resume-menu-panel {
-    position: relative;
-    top: auto;
     width: 100%;
-    margin-top: 0.65rem;
   }
 }
 

@@ -36,7 +36,7 @@ const About = () => (
         </p>
       </div>
 
-      <div className="mt-9 flex flex-wrap gap-3">
+      <div className="mt-9 flex flex-wrap items-start gap-3">
         <details className="resume-menu">
           <summary className="button-primary cursor-pointer list-none">
             View my résumé <span aria-hidden="true">⌄</span>
