@@ -1,8 +1,5 @@
-import { motion } from "framer-motion";
-
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
-import { fadeIn } from "../utils/motion";
 
 const highlights = [
   { label: "Based in", value: "Lille, France" },
@@ -13,7 +10,7 @@ const highlights = [
 
 const About = () => (
   <div className="about-layout">
-    <motion.div variants={fadeIn("right", "spring", 0.1, 0.7)}>
+    <div>
       <p className={styles.sectionSubText}>A little about me</p>
       <h2 className={styles.sectionHeadText}>More than one perspective.</h2>
       <div className="mt-8 max-w-2xl space-y-5 text-base leading-8 text-secondary sm:text-lg">
@@ -49,7 +46,7 @@ const About = () => (
               <span>English</span>
               <span aria-hidden="true">↗</span>
             </a>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+            <a href="/Badr-El-Ghazaoui-CV-French.pdf" target="_blank" rel="noopener noreferrer">
               <span>Français</span>
               <span aria-hidden="true">↗</span>
             </a>
@@ -76,10 +73,9 @@ const About = () => (
           GitHub
         </a>
       </div>
-    </motion.div>
+    </div>
 
-    <motion.aside
-      variants={fadeIn("left", "spring", 0.2, 0.7)}
+    <aside
       className="about-facts"
       aria-label="Profile highlights"
     >
@@ -102,7 +98,7 @@ const About = () => (
           Rooted in Morocco. Learning and building a life in France.
         </p>
       </div>
-    </motion.aside>
+    </aside>
   </div>
 );
 

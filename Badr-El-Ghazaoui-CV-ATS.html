@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Badr El Ghazaoui | CV</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 11mm 13mm 10mm;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        color: #111111;
+        background: #e9ebee;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 9.2pt;
+        line-height: 1.35;
+      }
+
+      body {
+        width: min(100%, 210mm);
+        min-height: 297mm;
+        margin: 24px auto;
+        padding: 11mm 13mm 10mm;
+        background: #ffffff;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+      }
+
+      header {
+        margin-bottom: 15pt;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 23pt;
+        line-height: 1.1;
+      }
+
+      .target-role {
+        margin-top: 4pt;
+        font-size: 12pt;
+        font-style: italic;
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2pt 10pt;
+        margin-top: 10pt;
+        font-size: 8.2pt;
+      }
+
+      .contact a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      section {
+        margin-top: 12pt;
+        break-inside: avoid;
+      }
+
+      h2 {
+        margin: 0 0 6pt;
+        padding-bottom: 3pt;
+        border-bottom: 0.8pt solid #222222;
+        font-size: 10.2pt;
+        line-height: 1.15;
+        text-transform: uppercase;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .entry {
+        margin-top: 6pt;
+        break-inside: avoid;
+      }
+
+      .entry-head {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: baseline;
+        gap: 4pt 10pt;
+      }
+
+      .entry-main strong {
+        font-weight: 700;
+      }
+
+      .entry-main em {
+        font-style: italic;
+      }
+
+      .entry-meta {
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      ul {
+        margin: 2pt 0 0 13pt;
+        padding: 0;
+        list-style: none;
+      }
+
+      li {
+        margin: 0;
+        padding-left: 0;
+      }
+
+      .dash-list li::before {
+        content: "- ";
+      }
+
+      .inline-list {
+        margin: 0;
+      }
+
+      .inline-list li {
+        display: inline;
+      }
+
+      .inline-list li + li::before {
+        content: " | ";
+        white-space: pre;
+      }
+
+      .detail {
+        margin-top: 1pt;
+      }
+
+      .compact-entry {
+        margin-top: 4pt;
+      }
+
+      @media screen and (max-width: 700px) {
+        html {
+          font-size: 11pt;
+        }
+
+        body {
+          width: 100%;
+          min-height: 100vh;
+          margin: 0;
+          padding: 28px 22px;
+          box-shadow: none;
+        }
+
+        .entry-head {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 1pt;
+        }
+
+        .entry-meta {
+          text-align: left;
+          white-space: normal;
+        }
+      }
+
+      @media print {
+        html,
+        body {
+          width: auto;
+          min-height: 0;
+          margin: 0;
+          padding: 0;
+          background: #ffffff;
+          box-shadow: none;
+        }
+
+        a {
+          color: #111111;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Badr El Ghazaoui</h1>
+        <p class="target-role">International Management Undergraduate</p>
+        <div class="contact">
+          <span>Lille, France</span>
+          <a href="mailto:badr@badrelghazaoui.com">badr@badrelghazaoui.com</a>
+          <a href="tel:+33776450955">+33 7 76 45 09 55</a>
+          <a href="https://badrelghazaoui.com">badrelghazaoui.com</a>
+          <a href="https://www.linkedin.com/in/badr-el-ghazaoui">linkedin.com/in/badr-el-ghazaoui</a>
+        </div>
+      </header>
+
+      <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Summary</h2>
+        <p>
+          International management student at ESTICE, Université Catholique de Lille, with a strong interest in technology,
+          cybersecurity, accounting, and operations. Multilingual, organized, and curious, with hands-on experience in
+          accounting support, reporting, document management, and coordination. Keen to apply analytical and technical
+          skills in an international environment.
+        </p>
+      </section>
+
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Professional Experience</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <p class="entry-main"><strong>Pedro Pièces SARL</strong>, <em>IT &amp; Accounting Intern</em></p>
+            <p class="entry-meta">May – July 2025 | Casablanca, Morocco</p>
+          </div>
+          <ul class="dash-list">
+            <li>Supported accounting operations, data entry, and reporting using Microsoft Word and Excel.</li>
+            <li>Organized, filed, and archived documents across departments.</li>
+            <li>Welcomed visitors and coordinated email correspondence and appointments.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <p class="entry-main"><strong>ESTICE, Université Catholique de Lille</strong></p>
+            <p class="entry-meta">2026 – Present | Lille, France</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <p class="entry-main"><strong>École Nationale de Commerce et de Gestion de Settat</strong></p>
+            <p class="entry-meta">2024 – 2026 | Settat, Morocco</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-head">
+            <p class="entry-main"><strong>Groupe Scolaire Le Cèdre</strong>, <em>Scientific Baccalaureate, Physics-Chemistry</em></p>
+            <p class="entry-meta">2012 – 2024 | Casablanca, Morocco</p>
+          </div>
+        </article>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <p><strong>Cybersecurity &amp; IT:</strong> Networking, Linux, SQL, risk analysis, Wireshark, Nmap, Metasploit.</p>
+        <p class="detail"><strong>Technical:</strong> Python, Java, JavaScript, React, HTML/CSS, PowerShell, Microsoft Office.</p>
+        <p class="detail"><strong>Professional:</strong> Accounting support, data entry, reporting, document management, coordination.</p>
+      </section>
+
+      <section aria-labelledby="languages-heading">
+        <h2 id="languages-heading">Languages</h2>
+        <ul class="inline-list">
+          <li><strong>Arabic</strong> (Native)</li>
+          <li><strong>French</strong> (Professional)</li>
+          <li><strong>English</strong> (Professional)</li>
+          <li><strong>Spanish</strong> (Basic)</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading">Certifications</h2>
+        <ul class="inline-list">
+          <li>Foundations of Cybersecurity — Google (2026)</li>
+          <li>Introduction to Cybersecurity Careers — IBM (2026)</li>
+          <li>One Million Prompters — Dubai Centre for Artificial Intelligence (2026)</li>
+          <li>TCF — France Éducation international (2026)</li>
+          <li>EF SET English Certificate (2023)</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="mun-heading">
+        <h2 id="mun-heading">Model United Nations</h2>
+        <article class="entry">
+          <div class="entry-head">
+            <p class="entry-main"><strong>Global Youth Diplomacy Initiative (GYDI) MUN 2026</strong>, <em>ECOSOC Delegate, Barbados</em></p>
+            <p class="entry-meta">December, 2026</p>
+          </div>
+          <p class="detail">
+            Represented Barbados in the Economic and Social Council at the Global Youth Diplomacy Initiative Model United Nations conference.
+          </p>
+        </article>
+      </section>
+
+      <section aria-labelledby="engagement-heading">
+        <h2 id="engagement-heading">Memberships &amp; Community Engagement</h2>
+        <ul class="dash-list">
+          <li><strong>Fédération des Associations de la Jeunesse Marocaine en France (AJMF)</strong> — Member of a national network of Moroccan youth associations.</li>
+          <li><strong>Moroccan Youth Organisation</strong> — Youth organisation member.</li>
+          <li><strong>Marocains en France</strong> — Member of a student community and support network.</li>
+          <li><strong>Open Worldwide Application Security Project (OWASP) Foundation</strong> — Active student member.</li>
+          <li><strong>Royal Moroccan Chess Federation</strong> — Member through Casablanca Youth Association.</li>
+          <li><strong>Institut Français du Maroc</strong> — Member, 2020–2026.</li>
+          <li><strong>Médiathèque La Grand-Plage</strong> — Current member, Roubaix.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

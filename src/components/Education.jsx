@@ -1,13 +1,10 @@
-import { motion } from "framer-motion";
-
 import { styles } from "../styles";
 import { education } from "../constants";
 import { SectionWrapper } from "../hoc";
-import { fadeIn } from "../utils/motion";
 
 const Education = () => (
   <div>
-    <motion.div variants={fadeIn("up", "spring", 0.1, 0.65)}>
+    <div>
       <p className={styles.sectionSubText}>Academic background</p>
       <div className="mt-2 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <h2 className={styles.sectionHeadText}>Education</h2>
@@ -16,13 +13,12 @@ const Education = () => (
           France.
         </p>
       </div>
-    </motion.div>
+    </div>
 
     <div className="mt-10 grid gap-4 lg:grid-cols-3">
-      {education.map((item, index) => (
-        <motion.article
+      {education.map((item) => (
+        <article
           key={`${item.company_name}-${item.date}`}
-          variants={fadeIn("up", "spring", index * 0.1, 0.65)}
           className="education-card"
         >
           <div className="flex items-start justify-between gap-4">
@@ -68,7 +64,7 @@ const Education = () => (
               </li>
             ))}
           </ul>
-        </motion.article>
+        </article>
       ))}
     </div>
   </div>

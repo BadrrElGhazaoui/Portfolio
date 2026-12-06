@@ -106,9 +106,6 @@ import knifethrowimage from "./knifethrow_demonstration.webp"
 import atsscreenerlanding from "./atsscreenerlanding.webp"
 // import enterpriseapitester from "./enterpriseapiui.png"
  
-// Use the stable route; dev/prod redirect to /resume/<basename>
-const resume = "/resume.pdf";
-
 export {
   html,
   linux,
@@ -172,7 +169,6 @@ export {
   premiere,
   cinema4d,
   // blender,  // unused - not in Tech.jsx
-  resume,
   // financialflowimage,
   atsscreenerlanding,
   // enterpriseapitester,
