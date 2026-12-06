@@ -1,5 +1,3 @@
-import { heroPortrait } from "../assets";
-
 const Hero = () => (
   <section className="hero-section relative isolate overflow-hidden px-6 pb-24 pt-36 sm:px-10 sm:pt-40 lg:px-16 lg:pb-32">
     <div className="hero-glow hero-glow-one" aria-hidden="true" />
@@ -43,11 +41,13 @@ const Hero = () => (
       <div className="hero-enter hero-enter-delay relative mx-auto w-full max-w-[430px] lg:ml-auto">
         <div className="hero-photo-frame relative aspect-[0.82] overflow-hidden rounded-[2rem] border border-white/10 p-2">
           <img
-            src={heroPortrait}
+            src="/hero-portrait-430.webp"
+            srcSet="/hero-portrait-430.webp 430w, /hero-portrait-700.webp 700w, /hero-portrait-900.webp 900w"
+            sizes="(max-width: 478px) calc(100vw - 4.125rem), 412px"
             alt="Portrait of Badr El Ghazaoui"
-            width="860"
-            height="1048"
-            fetchpriority="high"
+            width="900"
+            height="1352"
+            fetchPriority="high"
             decoding="async"
             className="h-full w-full rounded-[1.55rem] object-cover object-[50%_32%]"
           />

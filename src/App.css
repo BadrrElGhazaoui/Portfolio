@@ -242,6 +242,17 @@
   background: linear-gradient(90deg, #244a8f 0 33.333%, #ffffff 33.333% 66.666%, #ef4444 66.666% 100%);
 }
 
+.country-barbados {
+  background: linear-gradient(90deg, #00267f 0 33.333%, #ffc726 33.333% 66.666%, #00267f 66.666% 100%);
+}
+
+.barbados-trident {
+  height: 1rem;
+  width: 0.8rem;
+  background: #111827;
+  clip-path: polygon(0 0, 22% 0, 22% 28%, 42% 14%, 42% 0, 58% 0, 58% 14%, 78% 28%, 78% 0, 100% 0, 100% 46%, 61% 66%, 61% 100%, 39% 100%, 39% 66%, 0 46%);
+}
+
 .education-date {
   border: 1px solid rgba(49, 90, 130, 0.18);
   border-radius: 9999px;

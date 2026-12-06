@@ -74,41 +74,6 @@ import {
   ibm,
 } from "../assets";
 
-export const navLinks = [
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "education",
-    title: "Education",
-  },
-  {
-    id: "work",
-    title: "Work",
-  },
-  {
-    id: "certifications",
-    title: "Certifications",
-  },
-  {
-    id: "memberships",
-    title: "Memberships & cultural life",
-  },
-  {
-    id: "skills",
-    title: "Skills",
-  },
-  {
-    id: "projects",
-    title: "Projects",
-  },
-  {
-    id: "contact",
-    title: "Contact",
-  },
-];
-
 const services = [
   {
     title: "IT & Cybersecurity Enthusiast",
