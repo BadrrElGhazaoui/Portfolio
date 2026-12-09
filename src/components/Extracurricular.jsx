@@ -5,6 +5,7 @@ import { extracurricular } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn } from "../utils/motion";
 import { myoLogoData } from "../assets/myo-logo-data";
+import { pjdLogo, starlitFeminists } from "../assets";
 
 const CertificationCard = ({
   title,
@@ -155,6 +156,24 @@ const memberships = [
     note: "Current member",
     href: "https://www.ville-roubaix.fr/services-infos-pratiques/culture-et-patrimoine/livre-et-lecture/",
     tone: "border-cyan-200 bg-cyan-50 text-cyan-900",
+  },
+  {
+    logo: pjdLogo,
+    initials: "PJD",
+    name: "Parti de la Justice et du Développement",
+    detail: "Moroccan political party",
+    note: "Member",
+    href: "https://www.pjd.ma",
+    tone: "border-blue-200 bg-blue-50 text-blue-900",
+  },
+  {
+    logo: starlitFeminists,
+    initials: "SF",
+    name: "Starlit Feminists",
+    detail: "French teacher",
+    note: "Member",
+    href: "https://www.instagram.com/starlit_feminists/",
+    tone: "border-fuchsia-200 bg-fuchsia-50 text-fuchsia-900",
   },
 ];
 

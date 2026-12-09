@@ -45,7 +45,11 @@ const DeferredSection = ({ id, Component }) => {
       if (!entry.isIntersecting) return
       observer.disconnect()
       setShouldLoad(true)
-    }, { rootMargin: '350px 0px' })
+    }, {
+      // Keep mobile downloads focused on the next viewport; desktop can
+      // prefetch a little farther ahead without competing with the hero.
+      rootMargin: window.matchMedia('(max-width: 639px)').matches ? '160px 0px' : '350px 0px',
+    })
 
     observer.observe(section)
     return () => {

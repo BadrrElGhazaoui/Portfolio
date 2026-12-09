@@ -72,6 +72,11 @@ import {
   unicef,
   microsoft,
   ibm,
+  basicsOfFinance,
+  profitAndLoss,
+  hpLifeLogo,
+  pjdLogo,
+  starlitFeminists,
 } from "../assets";
 
 const services = [
@@ -254,6 +259,30 @@ const experiences = [
 
 
 const extracurricular = [
+  {
+    title: "Basics of Finance",
+    type: "HP LIFE Certificate of Completion",
+    icon: hpLifeLogo,
+    iconBg: "#315A82",
+    date: "June 2026",
+    points: [
+      "Foundations of personal and business finance, financial concepts, and practical money management.",
+    ],
+    credential: "https://www.life-global.org/certificate/e7ee94cf-1166-4230-a8b3-316f21f83248",
+    pdf: basicsOfFinance,
+  },
+  {
+    title: "Profit and Loss",
+    type: "HP LIFE Certificate of Completion",
+    icon: hpLifeLogo,
+    iconBg: "#315A82",
+    date: "June 2026",
+    points: [
+      "Understanding revenue, costs, profit, loss, and the fundamentals of reading business performance.",
+    ],
+    credential: "https://www.life-global.org/certificate/c6258056-b55f-4852-87b7-472fe307b129",
+    pdf: profitAndLoss,
+  },
   {
     title: "Foundations of Cybersecurity",
     type: "Professional Certificate",

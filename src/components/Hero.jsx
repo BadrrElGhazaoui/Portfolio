@@ -47,6 +47,7 @@ const Hero = () => (
             alt="Portrait of Badr El Ghazaoui"
             width="900"
             height="1352"
+            loading="eager"
             fetchpriority="high"
             decoding="async"
             className="h-full w-full rounded-[1.55rem] object-cover object-[50%_32%]"
