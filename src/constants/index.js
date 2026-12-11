@@ -75,7 +75,6 @@ import {
   basicsOfFinance,
   profitAndLoss,
   hpLifeLogo,
-  pjdLogo,
   starlitFeminists,
 } from "../assets";
 
