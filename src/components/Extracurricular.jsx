@@ -166,18 +166,32 @@ const memberships = [
     href: "https://www.instagram.com/starlit_feminists/",
     tone: "border-fuchsia-200 bg-fuchsia-50 text-fuchsia-900",
   },
+  {
+    logo: "/memberships/afnu-logo-blue.png",
+    initials: "AFNU",
+    name: "Association Française pour les Nations Unies",
+    detail: "French Association for the United Nations",
+    note: "Member · 2026",
+    href: "https://www.afnu.fr",
+    tone: "border-sky-200 bg-sky-50 text-sky-900",
+  },
+  {
+    logo: "https://eyp.org/content/themes/eyp/imgs/eyp.svg?x42156",
+    initials: "EYP",
+    name: "European Youth Parliament",
+    detail: "European network for civic education and intercultural exchange",
+    note: "Participant · 2026",
+    href: "https://eyp.org",
+    tone: "border-indigo-200 bg-indigo-50 text-indigo-900",
+  },
 ];
 
-const MembershipCard = ({ logo, initials, name, detail, note, href, tone }) => (
-  <a
-    href={href}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="group flex min-h-[142px] items-start gap-4 rounded-2xl border border-navy/10 bg-white p-5 shadow-card transition duration-200 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg"
-  >
+const MembershipCard = ({ logo, initials, name, detail, note, href, tone, documents }) => (
+  <article className="group flex min-h-[142px] flex-col rounded-2xl border border-navy/10 bg-white p-5 shadow-card transition duration-200 hover:-translate-y-1 hover:border-accent/40 hover:shadow-lg">
+    <a href={href} target="_blank" rel="noopener noreferrer" className="flex items-start gap-4 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
     <span
       style={logo === "/owasp-logo.svg" ? { backgroundColor: "#00549e" } : undefined}
-      className={`flex h-12 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border p-1.5 text-sm font-bold tracking-tight ${logo === "/owasp-logo.svg" ? "border-[#00549e]" : "bg-white"} ${tone}`}
+      className={`membership-logo flex h-12 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border p-1.5 text-sm font-bold tracking-tight ${logo === "/owasp-logo.svg" ? "border-[#00549e]" : "bg-white"} ${tone}`}
     >
       {logo && (
         <img
@@ -201,7 +215,23 @@ const MembershipCard = ({ logo, initials, name, detail, note, href, tone }) => (
       <span className="mt-1 block text-sm leading-5 text-secondary">{detail}</span>
       <span className="mt-3 block text-xs font-semibold uppercase tracking-[0.12em] text-accent">{note} <span aria-hidden="true" className="transition group-hover:translate-x-1">↗</span></span>
     </span>
-  </a>
+    </a>
+    {documents?.length > 0 && (
+      <div className="mt-4 flex flex-wrap gap-2 border-t border-navy/10 pt-4">
+        {documents.map((document) => (
+          <a
+            key={document.href}
+            href={document.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-9 items-center gap-2 rounded-lg border border-navy/10 bg-slate-50 px-3 py-2 text-xs font-semibold text-navy transition hover:border-accent/40 hover:bg-sky-50"
+          >
+            <span aria-hidden="true" className="text-accent">↗</span>{document.label}
+          </a>
+        ))}
+      </div>
+    )}
+  </article>
 );
 
 const Extracurricular = () => (

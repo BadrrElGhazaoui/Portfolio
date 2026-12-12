@@ -41,6 +41,7 @@ html {
 
 body {
   min-width: 280px;
+  overflow-x: hidden;
   background: #f8fafc;
   color: #10243d;
   -webkit-font-smoothing: antialiased;
@@ -54,11 +55,22 @@ body {
 
 img {
   display: block;
+  max-width: 100%;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+section {
+  scroll-margin-top: 5.5rem;
 }
 
 .hash-span {
@@ -418,12 +430,43 @@ a {
 }
 
 @media (max-width: 640px) {
+  html {
+    font-size: 15px;
+  }
+
+  section {
+    scroll-margin-top: 5rem;
+  }
+
+  .section-rendering {
+    width: 100%;
+  }
+
+  main {
+    overflow-x: clip;
+  }
+
+  .membership-logo {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+
   .hero-photo-frame {
     border-radius: 1.5rem;
   }
 
   .about-facts {
     padding: 1.25rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .membership-logo {
+    width: 4.25rem;
+  }
+
+  section {
+    scroll-margin-top: 6rem;
   }
 }
 
