@@ -75,7 +75,6 @@ import {
   basicsOfFinance,
   profitAndLoss,
   hpLifeLogo,
-  starlitFeminists,
 } from "../assets";
 
 const services = [
