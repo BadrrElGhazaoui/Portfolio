@@ -94,6 +94,15 @@ const CertificationCard = ({
 
 const memberships = [
   {
+    logo: "/memberships/unicef-logo.svg",
+    initials: "",
+    name: "UNICEF France",
+    detail: "Jeune Ambassadeur · Antenne Unicef Lille (Comité Hauts-de-France)",
+    note: "Jeune Ambassadeur",
+    href: "https://www.unicef.fr/",
+    tone: "border-sky-200 bg-sky-50 text-sky-900",
+  },
+  {
     logo: "https://frmechecs.ma/wp-content/uploads/2024/07/logo-V2.png",
     initials: "♞",
     name: "Royal Moroccan Chess Federation",
