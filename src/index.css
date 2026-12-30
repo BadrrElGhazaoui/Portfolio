@@ -280,6 +280,92 @@ section {
   pointer-events: none;
 }
 
+.experience-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(16, 36, 61, 0.1);
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #fff 0%, #f7f9fc 100%);
+  box-shadow: 0 24px 65px -48px rgba(16, 36, 61, 0.38);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(49, 90, 130, 0.3);
+  box-shadow: 0 28px 70px -48px rgba(16, 36, 61, 0.42);
+}
+
+.experience-logo {
+  display: flex;
+  width: 10rem;
+  height: 5rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid rgba(16, 36, 61, 0.1);
+  border-radius: 1rem;
+  padding: 0.4rem;
+  box-shadow: 0 12px 28px -18px rgba(16, 36, 61, 0.42);
+}
+
+.experience-logo img {
+  max-height: 100%;
+  border-radius: 0.65rem;
+}
+
+.experience-duration {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(49, 90, 130, 0.16);
+  border-radius: 999px;
+  background: rgba(49, 90, 130, 0.07);
+  padding: 0.24rem 0.58rem;
+  color: #24486b;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  white-space: nowrap;
+}
+
+.experience-mission-mark {
+  display: inline-flex;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.16rem;
+  border-radius: 999px;
+  background: rgba(49, 90, 130, 0.09);
+  color: #315a82;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+@media (max-width: 639px) {
+  .experience-card {
+    border-radius: 1rem;
+  }
+
+  .experience-logo {
+    width: 8.5rem;
+    height: 4.4rem;
+    border-radius: 0.85rem;
+  }
+
+  .experience-missions {
+    gap: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-card {
+    transition: none;
+  }
+}
+
 .hero-glow {
   position: absolute;
   z-index: 0;

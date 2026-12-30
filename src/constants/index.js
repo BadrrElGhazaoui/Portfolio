@@ -253,6 +253,20 @@ const experiences = [
       "Managed email correspondence and coordinated appointment scheduling.",
     ],
   },
+  {
+    title: "Assistant Administratif, Comptable et Fiscal (stagiaire)",
+    company_name: "KHM Consulting S.A.R.L.",
+    icon: "/khm-consulting.svg",
+    iconBg: "#14296f",
+    date: "1–30 décembre 2026",
+    duration: "1 mois",
+    points: [
+      "Appui à la gestion administrative et au suivi des pièces justificatives (factures, relevés).",
+      "Participation à la saisie comptable sur Sage et à la préparation des déclarations de TVA.",
+      "Suivi des dossiers d'importation (factures, transitaire, DUM, quittances douanières).",
+      "Appui au suivi de trésorerie : rapprochements bancaires, échéances et travaux de clôture.",
+    ],
+  },
 ];
 
 

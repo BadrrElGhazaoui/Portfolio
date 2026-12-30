@@ -94,6 +94,21 @@ const CertificationCard = ({
 
 const memberships = [
   {
+    logo: "/memberships/jtmi-logo-256.png",
+    initials: "JTMI",
+    name: "Jeunes Talents Marocains à l’International",
+    detail: "Secrétaire général adjoint",
+    note: "Bénévole · Maroc & international",
+    href: "https://jtmi.site",
+    tone: "border-emerald-200 bg-emerald-50 text-emerald-900",
+    documents: [
+      {
+        label: "View JTMI organigramme",
+        href: "https://jtmi.site/membres?categorie=Bureau+et+Conseil+d’administration",
+      },
+    ],
+  },
+  {
     logo: "/memberships/unicef-logo.svg",
     initials: "",
     name: "UNICEF France",
@@ -243,7 +258,7 @@ const Extracurricular = () => (
         Memberships &amp; cultural life
       </h2>
       <p className="mx-auto mt-4 max-w-2xl text-center text-sm leading-6 text-secondary sm:text-base">
-        Communities that connect my interests in chess, cybersecurity, culture, and reading across Morocco and France.
+        Communities and volunteer roles connecting youth engagement, chess, cybersecurity, culture, and reading across Morocco and France.
       </p>
       <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {memberships.map((membership) => (
